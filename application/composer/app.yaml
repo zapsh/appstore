@@ -1,6 +1,6 @@
 name: composer
 title: Composer
-version: [2.10.3]
+version: [2.11.3]
 category: application
 description: Composer is a dependency manager for PHP. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
 tags: [php, composer]

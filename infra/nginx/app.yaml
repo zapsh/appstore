@@ -1,6 +1,6 @@
 name: nginx
 title: Nginx
-version: [1.31.5]
+version: [1.31.10]
 license: Apache-2.0
 homepage: https://nginx.org
 platforms:

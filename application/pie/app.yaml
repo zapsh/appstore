@@ -3,9 +3,7 @@ title: PIE (PHP Installer for Extensions)
 version: ["latest"]
 category: application
 description: >
-  PIE 是 PHP 官方（PHP Foundation）推出的 PHP 扩展安装器，可为指定 PHP 版本从
-  PECL / 源码编译并安装扩展。装好本工具后，面板「服务配置 → PHP → 扩展」对 PHP 8.1+
-  实例的安装流程会自动改用 `pie install`，不再依赖 pecl 或手工 phpize 编译。
+  PIE is a command-line tool for installing PHP extensions. It can automatically download and compile the source code of the extension, and then install it into the PHP environment. It supports multiple PHP versions and can be used to manage extensions for different PHP installations.
 tags: [php, pie, extension, cli]
 scripts:
   install: install.sh
