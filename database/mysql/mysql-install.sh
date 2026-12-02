@@ -236,7 +236,7 @@ socket          = /tmp/mysql.sock
 basedir        = /usr/local/mysql
 datadir         = /usr/local/mysql/data
 log-error       = /var/log/mysql/error.log
-pid-file        = /var/run/mysqld.pid
+pid-file        = /var/run/mysqld/mysqld.pid
 skip-external-locking
 skip-name-resolve
 # listen on localhost only; matches info.yaml expose
@@ -384,7 +384,7 @@ instance: mysql-${MYSQL_SHORT_VERSION}
 install_dir: ${INSTALL_DIR}
 version: ${APP_VERSION}
 config_file: /etc/mysql/my.cnf
-pid_file: /var/run/mysqld.pid
+pid_file: /var/run/mysqld/mysqld.pid
 log_files:
   - /var/log/mysql/error.log
   - /var/log/mysql/mysql-slow.log
