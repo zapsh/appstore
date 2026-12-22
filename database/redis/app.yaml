@@ -1,0 +1,50 @@
+name: redis
+title: Redis
+version: [7.4.2, 7.2.6, 7.0.15, 6.2.17]
+license: BSD-3-Clause
+homepage: https://redis.io
+platforms:
+  - linux/amd64
+  - linux/arm64
+category: database
+description: Redis is an open-source in-memory data structure store, used as a database, cache and message broker.
+tags: [redis, database, cache, kv]
+allow_multiple_instances: 'no'
+author: zap
+organization_name: zap
+scripts:
+  install: install.sh
+  uninstall: uninstall.sh
+options:
+  install:
+    - name: BIND_ADDRESS
+      label: Bind Address
+      type: string
+      default: 127.0.0.1
+      desc: Address redis listens on. Use 0.0.0.0 only when the host is protected by a firewall.
+    - name: PORT
+      label: Port
+      type: number
+      default: 6379
+      desc: TCP port for redis-server.
+    - name: APPENDONLY
+      label: Append Only File
+      type: bool
+      default: true
+      desc: Enable AOF persistence (safer against abrupt restarts, slightly more disk I/O).
+    - name: MAXMEMORY
+      label: Max Memory
+      type: string
+      default: '0'
+      desc: Memory limit accepted by redis (e.g. 512mb, 2gb). 0 means unlimited.
+    - name: SET_DEFAULT
+      label: Global Commands
+      type: bool
+      default: false
+      desc: Create /usr/local/bin symlinks for redis-cli and redis-server.
+  uninstall:
+    - name: BACKUP_DATA
+      label: Backup Data
+      type: bool
+      default: true
+      desc: Copy /var/lib/redis and /etc/redis/redis.conf to /root/zap_bak/redis/ before removal.
